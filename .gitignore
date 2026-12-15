@@ -1,0 +1,8 @@
+# local / generated
+__pycache__/
+*.pyc
+workshop_item.vdf
+tools/
+
+# holds the Steam account name for publishing - never commit
+publish_config.json
